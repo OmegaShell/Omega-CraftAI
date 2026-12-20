@@ -1,3 +1,13 @@
+<!-- omega-readiness-v1 -->
+<p><a href="https://github.com/OmegaShell/Omega"><img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/omega-ai.svg" width="48" alt="Omega"/></a></p>
+
+**Source reference · [Omega](https://github.com/OmegaShell/Omega)** · [Upstream](https://github.com/storytold/craft-ai-integrations)
+
+Shared AI providers, tools and MCP integration; collected for evaluation.
+
+This repository has no separate commercial release target; readiness is tracked at the parent product. Original upstream documentation and license follow.
+<!-- end omega-readiness-v1 -->
+
 # Craft AI integrations
 
 <a href="https://sonarcloud.io/project/overview?id=storytold_craft-ai-integrations"><img alt="Scanned by SonarCloud" src="https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&logo=sonarqubecloud&logoColor=white"></a>
